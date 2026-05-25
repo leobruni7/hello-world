@@ -16,6 +16,6 @@ print(greet("Leo"))   # Hello, Leo!
 print(add(2, 3))      # 5
 ```
 
-## Instalation
+## Installation
 
-No dependencies requried. Just Python 3.8+.
+No dependencies required. Just Python 3.8+.
